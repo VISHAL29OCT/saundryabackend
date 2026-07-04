@@ -1,4 +1,4 @@
-const authRoutes = require("./routes/authRoutes");
+const authRoutes = require("./routes/AuthRoutes");
 const express = require("express");
 const cors = require("cors");
 const productRoutes = require("./routes/productRoute")
